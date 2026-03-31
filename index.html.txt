@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peak Performance Wellness</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0b0b;
+    color: #fff;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: black;
+    position: sticky;
+    top: 0;
+}
+
+nav h2 {
+    color: gold;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* HERO */
+header {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 45px;
+    color: gold;
+}
+
+header p {
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+button {
+    padding: 12px 25px;
+    background: gold;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* SERVICES */
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #111;
+    margin: 15px;
+    padding: 25px;
+    width: 260px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* TESTIMONIALS */
+.testimonial {
+    max-width: 500px;
+    margin: 20px auto;
+    background: #111;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* CONTACT FORM */
+input, textarea {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Peak Performance</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header>
+    <h1>Peak Performance Wellness</h1>
+    <p>Discreet Solutions for Confidence & Performance</p>
+    <button onclick="scrollToContact()">Get Started</button>
+</header>
+
+<!-- ABOUT -->
+<section>
+    <h2>About Us</h2>
+    <p>
+        We specialize in helping men improve confidence, performance, and personal wellness
+        through trusted and discreet solutions.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Enhancement Solutions</h3>
+            <p>Premium products designed for maximum performance.</p>
+        </div>
+        <div class="card">
+            <h3>Wellness Programs</h3>
+            <p>Personalized plans to meet your goals.</p>
+        </div>
+        <div class="card">
+            <h3>Private Consultation</h3>
+            <p>100% confidential expert guidance.</p>
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section>
+    <h2>Why Choose Us</h2>
+    <p>✔ Discreet Packaging</p>
+    <p>✔ Trusted by Clients</p>
+    <p>✔ Fast & Secure Delivery</p>
+    <p>✔ Premium Quality Products</p>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+    <h2>Client Reviews</h2>
+    <div class="testimonial">
+        <p>"Very discreet and effective. Highly recommend."</p>
+    </div>
+    <div class="testimonial">
+        <p>"Fast delivery and great customer support."</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact / Order</h2>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea placeholder="Your Message"></textarea>
+    <br>
+    <button>Submit</button>
+</section>
+
+<footer>
+    <p>© 2026 Peak Performance Wellness. All rights reserved.</p>
+</footer>
+
+<script>
+function scrollToContact() {
+    document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
